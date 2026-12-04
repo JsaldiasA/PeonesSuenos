@@ -28,3 +28,5 @@ Se esta editando la bateria, voy en desde el inicio hasta al compas 18. Se recor
 Se esta editando la bateria y bajo, voy en desde el inicio hasta el compaz 47.
 ## dia 3
 Se esta editando la bateria y bajo, voy en desde el inicio hasta el compaz 67. falta revisar bien el bajo.
+## dia 4
+Se termino la edicion, estoy a la espera de la opinion del resto para aprobar los cambios. solo en el segundo 24 hay un detalle con el bajo que vamos a decidir que hacer.
