@@ -30,3 +30,6 @@ Se esta editando la bateria y bajo, voy en desde el inicio hasta el compaz 47.
 Se esta editando la bateria y bajo, voy en desde el inicio hasta el compaz 67. falta revisar bien el bajo.
 ## dia 4
 Se termino la edicion, estoy a la espera de la opinion del resto para aprobar los cambios. solo en el segundo 24 hay un detalle con el bajo que vamos a decidir que hacer.
+## dia 5
+Se agregaron las pistas de drums y bass editadas. quedo pendiente la revision de la falla del bajo, en el segundo 23.
+Se va ultilizar la misma guitarra, pero se le va a poner la nueva configuracion de distorsion (disto1 disto2). se tiene que editar tambien para que cuadre vamos en el compas 20.
