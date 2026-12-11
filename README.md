@@ -33,3 +33,6 @@ Se termino la edicion, estoy a la espera de la opinion del resto para aprobar lo
 ## dia 5
 Se agregaron las pistas de drums y bass editadas. quedo pendiente la revision de la falla del bajo, en el segundo 23.
 Se va ultilizar la misma guitarra, pero se le va a poner la nueva configuracion de distorsion (disto1 disto2). se tiene que editar tambien para que cuadre vamos en el compas 20.
+## dia 6
+Se caudraron agregaron las guitarras con disto1 y disto2. re arreglo la pifia del bajo (Bass_edited2.wav). se encontraron unas pifias en la bateria pero se arreglaron igual(_Edited2.wav).
+Esperando las voces y opiniones del resto.
