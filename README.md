@@ -36,3 +36,6 @@ Se va ultilizar la misma guitarra, pero se le va a poner la nueva configuracion 
 ## dia 6
 Se caudraron agregaron las guitarras con disto1 y disto2. re arreglo la pifia del bajo (Bass_edited2.wav). se encontraron unas pifias en la bateria pero se arreglaron igual(_Edited2.wav).
 Esperando las voces y opiniones del resto.
+## dia 7
+Se agrego una 3ra guitarra pero diferente (guitar3_edited.wav). se edito el bajo en el primer coro, se corto y pego la parte del segundo coro para que sonara mas parejo (bajo_edited3).
+Esperando opiniones para finalizar Drum&bass&guitar
