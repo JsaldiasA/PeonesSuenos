@@ -39,3 +39,5 @@ Esperando las voces y opiniones del resto.
 ## dia 7
 Se agrego una 3ra guitarra pero diferente (guitar3_edited.wav). se edito el bajo en el primer coro, se corto y pego la parte del segundo coro para que sonara mas parejo (bajo_edited3).
 Esperando opiniones para finalizar Drum&bass&guitar
+## dia 8
+Se recupera archivo Bass_edited2.wav y se agrega, para tener la alternativa. El bajo Bass_edited3.wav es el definitivo. se arregla el nombre de una pista de drums que habia quedado con nombre session.
