@@ -1,5 +1,9 @@
 # PeonesSuenos
 Repo de cancion Suenos. Tempo 75 bpm
+# Ultimas Versiones
+Drums = edited2<br>
+Guitar 1(ritmca), 2(lead) ,3 (estero) = (edited)<br>
+Bass = edited3
 # Letra
 sueños que pueden realizar<br>
 sueños que al parecer no son real<br>
@@ -40,4 +44,5 @@ Esperando las voces y opiniones del resto.
 Se agrego una 3ra guitarra pero diferente (guitar3_edited.wav). se edito el bajo en el primer coro, se corto y pego la parte del segundo coro para que sonara mas parejo (bajo_edited3).
 Esperando opiniones para finalizar Drum&bass&guitar
 ## dia 8
-Se recupera archivo Bass_edited2.wav y se agrega, para tener la alternativa. El bajo Bass_edited3.wav es el definitivo. se arregla el nombre de una pista de drums que habia quedado con nombre session.
+Se recupera archivo Bass_edited2.wav y se agrega, para tener la alternativa. El bajo Bass_edited3.wav es el definitivo. se arregla el nombre de una pista de drums que habia quedado con nombre session. Se agrego guitar3_Edited.wav que tenia error la pista pa pista guitar 3 tiene distorsion en estereo ( derecho ritmica y left lead). Se agregaron las pistas de guitarras limpias.
+
